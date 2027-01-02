@@ -1,2 +1,2 @@
 Day 02 work
-I wasnt presenr on the coursework
+I wasnt present for the first part
